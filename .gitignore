@@ -1,0 +1,5 @@
+dataset/
+raw_data/
+aug_check/
+__pycache__/
+*.pyc
